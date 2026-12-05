@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNEB UACE Help Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <p class="prototype-notice"><strong>Student coursework prototype - not an official UNEB website.</strong> Dates and contact details are samples; verify information at <a href="https://uneb.ac.ug">uneb.ac.ug</a>. The Help Desk form is a demo and does not send or store enquiries.</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html" aria-current="page">Help Desk</a></li>
+        <li><a href="malpractice.html">Malpractice</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Candidate and Parent Help Desk</h2>
+    <p class="form-notice">Demonstration only: do not enter real personal details. This form does not send or store your information.</p>
+    <form id="helpdesk-form" onsubmit="return false;">
+      <label for="fullname">Full name *</label>
+      <input id="fullname" name="fullname" type="text" required>
+
+      <label for="email">Email address *</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="telephone">Telephone number *</label>
+      <input id="telephone" name="telephone" type="tel" required>
+
+      <!-- UACE index number format: U + four digits + / + three digits + / + one or two digits, for example U0001/123/21. -->
+      <label for="index">UACE index number *</label>
+      <input id="index" name="index" type="text" required pattern="[Uu][0-9]{4}/[0-9]{3}/[0-9]{1,2}" title="Example: U0001/123/21">
+
+      <label for="district">District *</label>
+      <select id="district" name="district" required>
+        <option value="">Choose a district</option>
+        <option>Gulu</option>
+        <option>Kampala</option>
+        <option>Mbarara</option>
+        <option>Mbale</option>
+        <option>Jinja</option>
+        <option>Fort Portal</option>
+      </select>
+
+      <fieldset>
+        <legend>Who is making the enquiry? *</legend>
+        <label><input type="radio" name="person" value="Candidate" required> Candidate</label>
+        <label><input type="radio" name="person" value="Parent"> Parent</label>
+        <label><input type="radio" name="person" value="School"> School</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Topic of enquiry *</legend>
+        <label><input type="checkbox" name="topic" value="Timetable" required> Timetable</label>
+        <label><input type="checkbox" name="topic" value="Materials"> Allowed materials</label>
+        <label><input type="checkbox" name="topic" value="Malpractice"> Malpractice</label>
+        <label><input type="checkbox" name="topic" value="Centre"> Examination centre</label>
+        <label><input type="checkbox" name="topic" value="Results"> Results</label>
+      </fieldset>
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Submit Enquiry</button>
+      <button type="button" onclick="window.open('https://uneb.ac.ug', '_blank', 'noopener')">UNEB SITE</button>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById("helpdesk-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-status").textContent =
+        "Demo only: no enquiry was sent or saved. Contact UNEB through its official website.";
+    });
+  </script>
+
+  <footer>
+    <p>UNEB Contact: +256 414 286 173 | support@uneb.ac.ug</p>
+    <p>Physical address: UNEB Headquarters, 35 Martyrs Way, Ntinda, Kampala, Uganda</p>
+    <p>&copy; 2026 Uganda National Examinations Board</p>
+  </footer>
+</body>
+</html>

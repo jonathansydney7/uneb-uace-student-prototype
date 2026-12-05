@@ -12,6 +12,7 @@ Deployment evidence included:
 1. `repository-files.png` shows the public repository and uploaded files.
 2. `pages-settings.png` shows Settings > Pages configured for `main` and `/ (root)`.
 3. `live-home.png` shows the live site and prototype notice.
+4. `live-home-mobile.png` shows the live site at a narrow mobile width.
 
 The GitHub account existed before this project, so an account-creation screenshot is not available. Do not represent a later sign-in screenshot as account creation.
 

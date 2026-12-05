@@ -21,5 +21,6 @@ GitHub's public account API lists the account's creation date as 4 September 202
 Before sharing the link, keep the prototype notice visible. The timetable dates and contact details are samples and must not be presented as confirmed UNEB information. The Help Desk form is a demo and does not send or store submitted information.
 
 Two SLA items for paid hosting:
-1. Availability: target 99.9% monthly uptime and define scheduled maintenance.
-2. Support and response: specify response and resolution times for critical outages and security incidents.
+GitHub Pages free hosting does not provide a project-specific contractual uptime or incident-response SLA. If UNEB moves to paid hosting, request:
+1. Availability: at least 99.5% monthly uptime, excluding notified maintenance, measured independently and reported monthly.
+2. Critical incidents: acknowledgement within four business hours, updates every four hours, and restoration or a workaround within one business day.

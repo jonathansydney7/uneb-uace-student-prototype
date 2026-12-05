@@ -1,19 +1,17 @@
 # Student Prototype Deployment
 
-Recommended free hosting: GitHub Pages.
+Hosting platform: GitHub Pages.
 
-Reason: it is free for public repositories, provides HTTPS, supports static HTML/CSS files, and publishes a direct public URL. This is a student coursework prototype, not an official UNEB service.
+Repository: https://github.com/jonathansydney7/uneb-uace-student-prototype
 
-Deployment steps:
-1. Sign in to GitHub.
-2. Create a public repository, for example `uneb-uace-student-prototype`.
-3. Upload `index.html`, `timetable.html`, `helpdesk.html`, `malpractice.html`, and `styles.css` to the repository root.
-4. Open repository Settings, select Pages, choose the `main` branch and `/ (root)`, and save.
-5. Wait for the publication status and open the generated HTTPS URL.
-6. Capture screenshots of the repository, uploaded files, Pages settings, successful deployment, and the live site.
+Live site: https://jonathansydney7.github.io/uneb-uace-student-prototype/
 
-Before sharing the link, verify that the prototype notice is visible. The timetable dates and contact details are samples and must not be presented as confirmed UNEB information. The Help Desk form is a demo and does not send or store submitted information.
+The public repository publishes the files in its `main` branch root. GitHub Pages serves the site over HTTPS. This is a student coursework prototype, not an official UNEB service.
 
-Two SLA items for paid hosting:
-1. Availability: target 99.9% monthly uptime and define scheduled maintenance.
-2. Support and response: specify response and resolution times for critical outages and security incidents.
+Deployment evidence to capture for the examination submission:
+1. Public repository and uploaded files.
+2. Settings > Pages showing `main` and `/ (root)`.
+3. GitHub Pages publication confirmation and live URL.
+4. Live home page showing the student-prototype notice.
+
+Before sharing the link, keep the prototype notice visible. The timetable dates and contact details are samples and must not be presented as confirmed UNEB information. The Help Desk form is a demo and does not send or store submitted information.

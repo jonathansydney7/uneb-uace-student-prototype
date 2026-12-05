@@ -175,9 +175,14 @@ button {
 }
 
 @media (max-width: 600px) {
-  nav ul,
+  nav ul {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
   nav a {
-    width: 100%;
+    width: auto;
+    white-space: nowrap;
   }
 
   table {

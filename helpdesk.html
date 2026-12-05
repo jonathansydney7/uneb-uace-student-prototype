@@ -57,7 +57,7 @@
 
       <fieldset>
         <legend>Topic of enquiry *</legend>
-        <label><input type="checkbox" name="topic" value="Timetable" required> Timetable</label>
+        <label><input type="checkbox" name="topic" value="Timetable"> Timetable</label>
         <label><input type="checkbox" name="topic" value="Materials"> Allowed materials</label>
         <label><input type="checkbox" name="topic" value="Malpractice"> Malpractice</label>
         <label><input type="checkbox" name="topic" value="Centre"> Examination centre</label>
@@ -74,10 +74,29 @@
   </main>
 
   <script>
-    document.getElementById("helpdesk-form").addEventListener("submit", function (event) {
+    const helpdeskForm = document.getElementById("helpdesk-form");
+    const topicCheckboxes = Array.from(helpdeskForm.querySelectorAll('input[name="topic"]'));
+    const formStatus = document.getElementById("form-status");
+
+    function validateTopics() {
+      const hasTopic = topicCheckboxes.some(function (checkbox) {
+        return checkbox.checked;
+      });
+      topicCheckboxes[0].setCustomValidity(hasTopic ? "" : "Select at least one topic.");
+    }
+
+    topicCheckboxes.forEach(function (checkbox) {
+      checkbox.addEventListener("change", validateTopics);
+    });
+
+    helpdeskForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      document.getElementById("form-status").textContent =
-        "Demo only: no enquiry was sent or saved. Contact UNEB through its official website.";
+      validateTopics();
+      if (!helpdeskForm.reportValidity()) {
+        return;
+      }
+      formStatus.textContent =
+        "Demo only: your enquiry passed validation, but no data was sent or saved. Contact UNEB through its official website.";
     });
   </script>
 
